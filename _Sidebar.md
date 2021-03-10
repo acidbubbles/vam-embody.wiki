@@ -21,5 +21,4 @@
 - [Hide geometry](https://github.com/acidbubbles/vam-timeline/wiki/Hide-geometry)
 - [Offset camera](https://github.com/acidbubbles/vam-timeline/wiki/Offset-camera)
 - [Snug](https://github.com/acidbubbles/vam-timeline/wiki/Snug)
-- [Snug](https://github.com/acidbubbles/vam-timeline/wiki/Snug)
 - [Automation](https://github.com/acidbubbles/vam-timeline/wiki/Automation)
