@@ -6,11 +6,11 @@
 
 ## Tools
 
-[Wizard](https://github.com/acidbubbles/vam-timeline/wiki/Wizard)
-[Import & export](https://github.com/acidbubbles/vam-timeline/wiki/Import-export)
-[Default profile](https://github.com/acidbubbles/vam-timeline/wiki/Import-export)
-[More tools](https://github.com/acidbubbles/vam-timeline/wiki/More-tools)
-[Diagnostics](https://github.com/acidbubbles/vam-timeline/wiki/Diagnostics)
+- [Wizard](https://github.com/acidbubbles/vam-timeline/wiki/Wizard)
+- [Import & export](https://github.com/acidbubbles/vam-timeline/wiki/Import-export)
+- [Default profile](https://github.com/acidbubbles/vam-timeline/wiki/Import-export)
+- [More tools](https://github.com/acidbubbles/vam-timeline/wiki/More-tools)
+- [Diagnostics](https://github.com/acidbubbles/vam-timeline/wiki/Diagnostics)
 
 ## Modules
 
