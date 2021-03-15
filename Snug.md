@@ -1,3 +1,5 @@
+[![Snug Demo](https://img.youtube.com/vi/QmCiIuVMKlQ/0.jpg)](https://www.youtube.com/watch?v=QmCiIuVMKlQ)
+
 Better VR controller alignement in possession mode
 
 > Check out [Snug on Virt-A-Mate Hub](https://hub.virtamate.com/resources/snug.104/)
