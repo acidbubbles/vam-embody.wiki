@@ -4,6 +4,8 @@
 
 [Concept](https://github.com/acidbubbles/vam-embody/wiki/Concept)
 
+[Tips](https://github.com/acidbubbles/vam-embody/wiki/Tips)
+
 ## Tools
 
 - [Wizard](https://github.com/acidbubbles/vam-embody/wiki/Wizard)
