@@ -16,3 +16,7 @@ Right now, it's still under development. You can get it by subscribing on [Patre
 # How to install it?
 
 Check out the [Getting started](https://github.com/acidbubbles/vam-embody/wiki/Getting-started) guide for a walkthrough.
+
+# Thanks!
+
+If you like what I do, subscribe to my [Patreon](https://www.patreon.com/acidbubbles) and get new features and plugins early!
