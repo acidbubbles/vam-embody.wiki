@@ -1,1 +1,1 @@
-https://i.imgur.com/KGvqvpq.png
+![World Scale Screen](https://i.imgur.com/KGvqvpq.png)
