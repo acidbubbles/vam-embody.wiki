@@ -6,9 +6,9 @@
 
 [Tips](https://github.com/acidbubbles/vam-embody/wiki/Tips)
 
-## Screns
+## Screens
 
-- [Home](https://github.com/acidbubbles/vam-embody/wiki/Home-screen
+- [Home](https://github.com/acidbubbles/vam-embody/wiki/Home-screen)
 - [Wizard](https://github.com/acidbubbles/vam-embody/wiki/Wizard)
 - [Import & export](https://github.com/acidbubbles/vam-embody/wiki/Import-export)
 - [Default profile](https://github.com/acidbubbles/vam-embody/wiki/Import-export)
@@ -17,11 +17,10 @@
 
 ## Modules
 
-- [Trackers](https://github.com/acidbubbles/vam-embody/wiki/Trackers)
-- [Passenger](https://github.com/acidbubbles/vam-embody/wiki/Passenger)
-- [Eye target](https://github.com/acidbubbles/vam-embody/wiki/Eye-target)
 - [World scale](https://github.com/acidbubbles/vam-embody/wiki/World-scale)
 - [Hide geometry](https://github.com/acidbubbles/vam-embody/wiki/Hide-geometry)
 - [Offset camera](https://github.com/acidbubbles/vam-embody/wiki/Offset-camera)
+- [Passenger](https://github.com/acidbubbles/vam-embody/wiki/Passenger)
+- [Trackers](https://github.com/acidbubbles/vam-embody/wiki/Trackers)
+- [Eye target](https://github.com/acidbubbles/vam-embody/wiki/Eye-target)
 - [Snug](https://github.com/acidbubbles/vam-embody/wiki/Snug)
-- [Automation](https://github.com/acidbubbles/vam-embody/wiki/Automation)
