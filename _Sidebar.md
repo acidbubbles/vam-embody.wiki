@@ -6,8 +6,9 @@
 
 [Tips](https://github.com/acidbubbles/vam-embody/wiki/Tips)
 
-## Tools
+## Screns
 
+- [Home](https://github.com/acidbubbles/vam-embody/wiki/Home-screen
 - [Wizard](https://github.com/acidbubbles/vam-embody/wiki/Wizard)
 - [Import & export](https://github.com/acidbubbles/vam-embody/wiki/Import-export)
 - [Default profile](https://github.com/acidbubbles/vam-embody/wiki/Import-export)
