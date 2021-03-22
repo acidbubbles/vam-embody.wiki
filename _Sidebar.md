@@ -11,7 +11,6 @@
 - [Home](https://github.com/acidbubbles/vam-embody/wiki/Home-screen)
 - [Wizard](https://github.com/acidbubbles/vam-embody/wiki/Wizard)
 - [Import & export](https://github.com/acidbubbles/vam-embody/wiki/Import-export)
-- [Default profile](https://github.com/acidbubbles/vam-embody/wiki/Import-export)
 - [More tools](https://github.com/acidbubbles/vam-embody/wiki/More-tools)
 - [Diagnostics](https://github.com/acidbubbles/vam-embody/wiki/Diagnostics)
 
