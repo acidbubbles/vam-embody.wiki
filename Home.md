@@ -1,5 +1,7 @@
 # What is Embody?
 
+[![Embody with Leap Motion](https://img.youtube.com/vi/SFk56NnGhmY/0.jpg)](https://www.youtube.com/watch?v=SFk56NnGhmY)
+
 - It makes possession feel right by adjusting the eyes position, the hands position, and by hiding the geometry so you don't see floating eyeballs when you're moving.
 - It allows easy and precise full-body tracking using vive trackers, and gives more options for adjustments
 - It adds features such as leap motion integration and mirrors eye tracking, so looking at yourself in the mirror feels more natural.
