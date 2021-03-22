@@ -1,1 +1,1 @@
-https://i.imgur.com/gh2iZZh.png
+![Home Screen](https://i.imgur.com/gh2iZZh.png)
