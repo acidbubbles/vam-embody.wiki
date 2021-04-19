@@ -22,6 +22,12 @@ To activate embody, you have multiple options:
 
 To exit Embody, you can either press <kbd>Esc</kbd> on your keyboard, or open the menu in VR. This will immediately exit Embody.
 
+# Vive Trackers
+
+You have two options to map your vive trackers; you can either use the wizard, or you can use the "Align All Vive Trackers" button in the [Trackers screen](https://github.com/acidbubbles/vam-embody/wiki/Trackers). If you do the wizard, you can always tweak your settings later.
+
+If Natural Locomotion is installed, you will need to [follow these instructions](https://trello.com/c/KB0IqHb3/1253-note-on-vive-trackers-you-must-bind-them-in-steamvr-now-to-specific-roles-and-natural-locomotion-prevents-vam-from-seeing-them)
+
 # Using the Wizard
 
 There are a _ton_ of options in Embody, but you might not have the patience to learn them all. So, I've built a nice wizard that walks you through all available options, step by step.
