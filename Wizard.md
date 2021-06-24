@@ -4,6 +4,8 @@
 
 There are a ton of options in Embody, but you might not have the patience to learn them all. So, I've built a nice wizard that walks you through all available options, step by step.
 
+## What does it do?
+
 You don't have to configure it all at once; start with the first steps, and skip what you're not interested in. Here's an overview of the wizard's goals:
 
 - Record your height, either using your current "floor height", or by leaving a controller on the floor, get a more precise measurement (recommended for full body tracking). This allows setting a world scale that makes your feet distance in VR the same as your actual height, making everything feel more natural.
@@ -11,6 +13,11 @@ You don't have to configure it all at once; start with the first steps, and skip
 - Save default profile. This means every time you open a scene, your height, vice trackers map and snug profile will be used, so you don't have to go through the setup again.
 
 You can run the wizard multiple times and/or make manual adjustments, this is really a question of preference.
+
+## Things to keep in mind
+
+- While the wizard is running, it will prevent you from selecting other atoms.
+- The wizard will adapt to your setup; if it doesn't detect vive tracker, it will skip that step.
 
 # Experimental features
 
