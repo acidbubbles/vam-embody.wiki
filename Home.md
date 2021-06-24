@@ -1,3 +1,5 @@
+> In a hurry? Move on to [Getting Started](https://github.com/acidbubbles/vam-embody/wiki/Getting-started)
+
 # What is Embody?
 
 - It makes possession feel right by adjusting the eyes position, the hands position, and by hiding the geometry so you don't see floating eyeballs when you're moving.
