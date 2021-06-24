@@ -2,7 +2,6 @@
 
 - [Welcome](https://github.com/acidbubbles/vam-embody/wiki)
 - [Getting Started](https://github.com/acidbubbles/vam-embody/wiki/Getting-started)
-- [Concept](https://github.com/acidbubbles/vam-embody/wiki/Concept)
 - [Tips](https://github.com/acidbubbles/vam-embody/wiki/Tips)
 - [Leap Motion](https://github.com/acidbubbles/vam-embody/wiki/Leap-Motion)
 - [Videos](https://github.com/acidbubbles/vam-embody/wiki/Videos)
