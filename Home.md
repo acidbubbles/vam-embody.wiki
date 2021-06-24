@@ -1,4 +1,4 @@
-> In a hurry? Move on to [Getting Started](https://github.com/acidbubbles/vam-embody/wiki/Getting-started)
+> In a hurry? [Download Embody](https://hub.virtamate.com/resources/embody-beta.6513/) and move on to [Getting Started](https://github.com/acidbubbles/vam-embody/wiki/Getting-started)
 
 # What is Embody?
 
@@ -8,12 +8,6 @@
 - It allows dynamically adjusting your hands so you're able to touch yourself in real life and have the model do the same despite different body proportions.
 - It allows possessing you! This mode, known as Passenger, can induce nausea however, but if you're comfortable with VR camera movement, it can create some very unique experiences.
 - It's the successor to the well-known [Improved PoV](https://hub.virtamate.com/resources/improved-pov.102/), [Passenger](https://hub.virtamate.com/resources/passenger.103/) and [Snug](https://hub.virtamate.com/resources/snug.104/) plugins. It includes all features from each and more.
-
-# How to get it?
-
-Here's the official download page for Embody: https://hub.virtamate.com/resources/embody-beta.6513/
-
-Right now, it's still under development. You can get it by subscribing on [Patreon](https://www.patreon.com/acidbubbles)
 
 # Getting started
 
