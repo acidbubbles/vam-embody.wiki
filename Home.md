@@ -9,15 +9,17 @@
 
 # How to get it?
 
+Here's the official download page for Embody: https://hub.virtamate.com/resources/embody-beta.6513/
+
 Right now, it's still under development. You can get it by subscribing on [Patreon](https://www.patreon.com/acidbubbles)
 
-# How to install it?
+# Getting started
 
 Check out the [Getting started](https://github.com/acidbubbles/vam-embody/wiki/Getting-started) guide for a walkthrough.
 
 # How to report bugs?
 
-You can activate the `Diagnostics: Record Diag. Data` toggle in `Other settings`, run the wizard to do what causes the issue (you can take a snapshot in the Diagnostics window, the wizard will automatically create snapshots) and send me the scene. The best way is through Discord, but you can also use Hub's Discussion tab or GitHub Issues.
+You can activate the `Diagnostics: Record Diag. Data` toggle in `Other settings`, run the wizard to do what causes the issue (you can take a snapshot in the Diagnostics window, the wizard will automatically create snapshots), and send me the scene. The best way is through Discord, but you can also use Hub's Discussion tab or GitHub Issues.
 
 # Thanks!
 
