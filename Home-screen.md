@@ -1,4 +1,4 @@
-![Home Screen](https://i.imgur.com/gh2iZZh.png)
+![Home Screen](https://i.imgur.com/dE4cFv3.png)
 
 # Launch Wizard
 
