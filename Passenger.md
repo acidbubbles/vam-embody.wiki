@@ -1,4 +1,4 @@
-![Passenger Screen](https://i.imgur.com/5UCeZkz.png)
+![Passenger Screen](https://i.imgur.com/mFk69vt.png)
 
 Check out [Passenger on Virt-A-Mate Hub](https://hub.virtamate.com/resources/passenger.103/)
 
