@@ -1,4 +1,4 @@
-![Wizard Screen](https://i.imgur.com/pq6Vctn.png)
+![Wizard Screen](https://i.imgur.com/5odBiuG.png)
 
 # Using the Wizard
 
