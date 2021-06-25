@@ -24,4 +24,4 @@ There are many modules that you can use, depending on what you're looking for; t
 - [Trackers](https://github.com/acidbubbles/vam-embody/wiki/Trackers) is responsible for tracking your head, hands and Vive trackers. It also integrates with Leap Motions for position and/or fingers.
 - [Eye target](https://github.com/acidbubbles/vam-embody/wiki/Eye-target) is responsible for controlling the eyes so they look back when you look in a mirror
 - [Snug](https://github.com/acidbubbles/vam-embody/wiki/Snug) identifies the VR model proportions, and displace the VR hands so they fit your own body. For example, touching your navel in reality should also touch the VR model navel, even though it may have different proportions.
-- [Tools]https://github.com/acidbubbles/vam-embody/wiki/More-tools)
+- [Other Settings](https://github.com/acidbubbles/vam-embody/wiki/Other-Settings)
