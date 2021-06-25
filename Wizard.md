@@ -21,12 +21,14 @@ You can run the wizard multiple times and/or make manual adjustments, this is re
 
 # Experimental features
 
+You usually won't need them, as they usually cause as many issues as they try to solve!
+
+## Vive Trackers 2-Step Wizard
+
+Uses a more "guided" approach, but in general doesn't work as well as the simple method.
+
 ## Snug Wizard
 
 For your first time using Embody, you might want to skip this and see how possession feels. If you try to touch your hips or abdomen, but see your hands far away from the model's body in VR, Snug can help with that. While the wizard walks you through automated steps to guess how your body compares to the VR body, you'll probably want to make adjustments in the Snug settings screen. There's a lot of options in there, but long story short, it simply checks what your size is, and the offset of your body center compared to the model. You'll see two rings for the head, chest, abdomen, and hip; one of the rings is the VR body proportion, the other is yours. What Snug will do is simply check where your real hand is relative to your ring, and move it at the equivalent position on the model's ring. This wizard requires you to try very hard to keep your body still while your hands follow the motions, and it won't work for inside-out tracking (when the cameras are in the headset).
 
 [![Embody Wizard Walkthrough](https://img.youtube.com/vi/YVc7cxKhScY/0.jpg)](https://www.youtube.com/watch?v=YVc7cxKhScY)
-
-## Vive Trackers 2-Step Wizard
-
-Uses a more "guided" approach, but in general doesn't work as well as the simple method.
