@@ -1,0 +1,1 @@
+![Other Settings Screen](https://i.imgur.com/9pzcc8N.png)

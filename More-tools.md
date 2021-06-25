@@ -1,1 +1,0 @@
-![More Tools Screen](https://i.imgur.com/H1wo7SJ.png)
