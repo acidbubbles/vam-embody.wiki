@@ -25,4 +25,4 @@ You can run the wizard multiple times and/or make manual adjustments, this is re
 
 [![Embody Wizard Walkthrough](https://img.youtube.com/vi/YVc7cxKhScY/0.jpg)](https://www.youtube.com/watch?v=YVc7cxKhScY)
 
-**Experimental Vive Trackers Wizard**: Uses a more "guided" approach, but in general doesn't work as well as the simple method.
+**Vive Trackers 2-Step Wizard**: Uses a more "guided" approach, but in general doesn't work as well as the simple method.
