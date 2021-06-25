@@ -1,4 +1,4 @@
-![Import/Export Screen](https://i.imgur.com/thplVeH.png)
+![Import/Export Screen](https://i.imgur.com/kWRkfOJ.png)
 
 Embody uses a profile that is stored outside of your scenes, so you don't have to setup your height, vive trackers and snug every time.
 
