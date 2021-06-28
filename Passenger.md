@@ -22,6 +22,12 @@ You can exit Passenger by pressing <kbd>Exc</kbd> on your keyboard, or by openin
 - `Prevent Camera Roll` will avoid having the VR camera rotate around the Z axis; this can reduce nausea in some cases, but will not be aligned with the model's actual rotation.
 - `Head-eyes Distance Offset` allows you to tweak how advanced will the VR camera be; it might be useful for example to have the eyes a little bit further or closer to the face in some scenes.
 
+## Look At
+
+- `Look At Eye Target` will ignore the head's rotation, and instead keep the VR camera aligned with the `eyeTargetControl`. You can parent it to another object in the scene to keep the object in view.
+- `Select Eye Target` allows you to quickly select the `eyeTargetControl` in VaM.
+- `Look At Weight` drives how fast will the VR camera align towards the `eyeTargetControl`. `1` means it will always be aligned, and lower values will have a delay, which can make head movements smoother.
+
 # History
 
 This was initially a separate plugin: Check out [Passenger on Virt-A-Mate Hub](https://hub.virtamate.com/resources/passenger.103/)
