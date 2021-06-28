@@ -28,6 +28,11 @@ You can exit Passenger by pressing <kbd>Exc</kbd> on your keyboard, or by openin
 - `Select Eye Target` allows you to quickly select the `eyeTargetControl` in VaM.
 - `Look At Weight` drives how fast will the VR camera align towards the `eyeTargetControl`. `1` means it will always be aligned, and lower values will have a delay, which can make head movements smoother.
 
+## Rotation and Position
+
+- `Smoothing` will smooth acceleration and deceleration of the VR camera, resulting in smoothing movements but latency. It's usually better to design the scene so movements are smooth, but this can also help. Note that for VR sickness, usually having a _stable_ speed is preferable.
+- `X, Y, Z` allows tweaking the VR camera's position and rotation. Note that you'll need to have the position and rotation lock to see clearly the effect of those sliders.
+
 # History
 
 This was initially a separate plugin: Check out [Passenger on Virt-A-Mate Hub](https://hub.virtamate.com/resources/passenger.103/)
