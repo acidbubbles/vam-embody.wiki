@@ -4,3 +4,13 @@
 
 This module is responsible for tracking your head, hands and Vive trackers. It also integrates with Leap Motions for position and/or fingers.
 
+The `Tracker` menu lets you choose between the VR headset (`Head`) the VR controllers (`LeftHand`, `RightHand`), and the Vive Trackers (`ViveTracker1..8`), if they are detected.
+
+- `(Tracker) Enabled` determines whether the tracker will actually affect the bound controller or not. For example, if you turn that off for `Head`, when activating Embody, you will not be teleported, and your head will not control anything.
+- `Fingers Tracking` (only for hands) determines whether fingers will move when you use `Grab`; if you have a Leap Motion, it will also allow controlling individual fingers.
+- `Position Tracking` (only for hands) can be turned off you you want to animate fingers only using Leap Motion.
+- `Use Leap Motion Position` (only for hands) lets the Leap Motion control the hand position. When off, the VR controller will control the hand position.
+- `Keep physics hold strength` avoids having the spring changes when activating Embody. When off, the spring will be greatly increased so movements are faithfully reproduced in VR, but if you wish to tweak this manually, turn this on.
+- `Offset` will move the bound control in relation to your tracker.
+- `Rotate Controller` will rotate the bound control in relation to your tracker..
+- `Rotate Around Tracker` allows you to move and rotate the bound control around your VR tracker.
