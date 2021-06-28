@@ -4,19 +4,31 @@
 
 > Fields marked with a `*` suffix will be loaded from your profile rather than from the scene if the `Use Profile` toggle is on.
 
-Better VR controller alignement in possession mode
-
-> Check out [Snug on Virt-A-Mate Hub](https://hub.virtamate.com/resources/snug.104/)
-
-### What does it do
-
-Identify the VR model proportions, and displace the VR hands so they fit your own body. For example, touching your navel in reality should also touch the VR model navel, even though it may have different proportions.
+Identifies the VR model proportions, and displaces the VR hands so they fit your own body. For example, touching your navel in reality should also touch the VR model navel, even though it may have different proportions.
 
 This should provide improved realism when touching your own body while possessing a person in Virt-A-Mate.
 
-![vam-snug default ring size](screenshots/vam-snug-anchors.png)
+# How to use
 
-### Videos
+Activate Snug in the [main menu](https://github.com/acidbubbles/vam-embody/wiki/Home-screen). You can now open the Snug Settings, and select `Preview Offset`; you should see rings appear. Those are "anchors", which represents the virtual model proportions compared to yours.
+
+
+
+World scale should be configured correctly, until your arms stretch horizontally naturally (the model shouldn't look like the arms are being teared of, nor be too bended when yours are extended).
+
+Now to adjust to your own body proportions. For each anchor, adjust the "Size" and "Scale" values until the rings fit with your own body size (doesn't need to be ultra precise). For example, if you touch your own navel, the abdomen anchor (white) should touch your controller's position.
+
+You should see a yellow line connecting your controller to the "adjusted" controller position, where the VR hand will be. This is only to help visualize the displacement.
+
+You can now proceed with possessing the model. First, uncheck the `Preview Offset` toggle. Then, activate Embody.
+
+You can make some adjustments to your hand rotation too in the [Trackers screen](https://github.com/acidbubbles/vam-embody/wiki/Trackers).
+
+You should now be able to interact with your own body, and have the virtual model do the same thing even though your proportions differ!
+
+# Videos
+
+Note that those videos were made with the "old" Snug, but the principles should still apply, except that the "VR proportions" are automatically configured in Embody.
 
 Snug standing tutorial:
 
@@ -26,20 +38,6 @@ Snug sitting tutorial:
 
 [![Snug Sitting Tutorial](https://img.youtube.com/vi/ljJgaQqVssk/0.jpg)](https://www.youtube.com/watch?v=ljJgaQqVssk)
 
-### How to use
+# History
 
-Add `Snug.cs` to a Person atom. You should see rings appear. Those are "anchors", which represents the virtual model proportions.
-
-Play with the "virtual offset" and "virtual scale" values until the rings fit (does't need to be ultra precise).
-
-First, try possessing the model normally and play with the world scale until your arms stretch horizontally naturally (the model shouldn't look like the arms are being teared of, nor be too bended when yours are extended). I also recommend [vam-improved-pov](https://github.com/acidbubbles/vam-improved-pov) to help with the eyes position, otherwise the body will always feel too far behind.
-
-Now to adjust to your own body proportions. For each anchor, adjust the "physical" scale and offset until it matches where your actual hand is. For example, if you touch your own navel, the abdomen physical anchor (white) should touch your controller position.
-
-You should see a yellow line connecting your controller, then the "adjusted" controller position, and finally reach the center of the model. This is only to help visualize the displacement.
-
-You can now proceed with possessing the model. First, uncheck the `Show Visual Cues` checkbox in the plugin UI. Then, possess the person, but do not possess the hands. Finally, check the `Possess Hands` checkbox in the Snug plugin interface.
-
-You can make some finer adjustments to the physical scale and offset, as well as your hands, so that they better align with yours using the Hand Offset and Rotation sliders. You can move your hands in front of your eyes and put your headset on and off until the position matches.
-
-You should now be able to interact with your own body, and have the virtual model do the same thing even though your proportions differ!
+This was initially a separate project: [Snug on Virt-A-Mate Hub](https://hub.virtamate.com/resources/snug.104/)
