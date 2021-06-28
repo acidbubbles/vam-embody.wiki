@@ -10,7 +10,11 @@ The `Tracker` menu lets you choose between the VR headset (`Head`) the VR contro
 - `Fingers Tracking` (only for hands) determines whether fingers will move when you use `Grab`; if you have a Leap Motion, it will also allow controlling individual fingers.
 - `Position Tracking` (only for hands) can be turned off you you want to animate fingers only using Leap Motion.
 - `Use Leap Motion Position` (only for hands) lets the Leap Motion control the hand position. When off, the VR controller will control the hand position.
+- `Controls position / rotation` (only for vive trackers) allows disabling rotation or position affecting the bound control.
 - `Keep physics hold strength` avoids having the spring changes when activating Embody. When off, the spring will be greatly increased so movements are faithfully reproduced in VR, but if you wish to tweak this manually, turn this on.
 - `Offset` will move the bound control in relation to your tracker.
 - `Rotate Controller` will rotate the bound control in relation to your tracker..
 - `Rotate Around Tracker` allows you to move and rotate the bound control around your VR tracker.
+- `Sync to other hand` (only for hands) will automatically apply all settings to the other hand.
+
+- `Map to control` (only for vive trackers) will automatically assign the vive tracker to the nearest control, and save the offset and rotation. To use it, first align the desired vive tracker to the control you want to map it to, and click this button.
