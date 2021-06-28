@@ -21,3 +21,7 @@ Clothes will be hidden if:
 ## Geometry
 
 This means the skin, eye, mouth etc. Some models may overwrite shaders or change materials, which will break this.
+
+# History
+
+This was originally a separate plugin: [Improved PoV](https://github.com/acidbubbles/vam-improved-pov)
