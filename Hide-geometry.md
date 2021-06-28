@@ -24,4 +24,4 @@ This means the skin, eye, mouth etc. Some models may overwrite shaders or change
 
 # History
 
-This was originally a separate plugin: [Improved PoV](https://github.com/acidbubbles/vam-improved-pov)
+This was originally a separate plugin: [Improved PoV](https://hub.virtamate.com/resources/improved-pov.102/)
