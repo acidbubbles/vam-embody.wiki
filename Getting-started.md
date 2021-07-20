@@ -2,7 +2,7 @@
 
 Here's the official download page for Embody: https://hub.virtamate.com/resources/embody-beta.6513/
 
-> Embody is still in early access. Subscribe on [Patreon](https://www.patreon.com/acidbubbles) to have a chance to try it while it's still under development! You can also clone this repository, however it _will_ be broken and I cannot support non-var releases. However if you wanted to  contribute to the project, you're in the right place! Reach out to me to discuss improvements you'd like to make.
+> Subscribe on [Patreon](https://www.patreon.com/acidbubbles) to have a chance to try new features under development! You can also clone this repository, however it _will_ be broken and I cannot support non-var releases. If you want to contribute to the project, you're in the right place! Reach out to me to discuss improvements you'd like to make.
 
 Once you have the `AcidBubbles.Embody.0.var` file (where `0` is the version of the plugin, the higher the better), drop it in the `AddonPackages` folder.
 
