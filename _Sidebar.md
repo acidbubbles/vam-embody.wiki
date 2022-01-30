@@ -20,3 +20,7 @@
 - [Snug](https://github.com/acidbubbles/vam-embody/wiki/Snug)
 - [Other Settings](https://github.com/acidbubbles/vam-embody/wiki/Other-Settings)
 - [Diagnostics](https://github.com/acidbubbles/vam-embody/wiki/Diagnostics)
+
+## Tips
+
+- [Puppeteering](https://github.com/acidbubbles/vam-embody/wiki/Puppeteering)
